@@ -1,0 +1,61 @@
+
+  
+ body {
+background-color:white;
+
+ }
+ header{
+background-color: #d3dad6;
+text-align: left;
+
+
+
+
+ }
+
+
+img{
+width: 300px;
+
+
+
+
+
+}
+.designer-left{
+text-align: left;
+}
+.designer-right{
+
+text-align: left;
+}
+.designer-right h2{
+
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+    line-height: 1.1;
+}
+
+
+
+
+
+
+ h1{
+color: #1e60a2;}
+h2{
+color: #b94f0e;}
+ div{
+
+background-color: skyblue;
+font-size: large;
+
+
+
+ }
+ footer{
+background-color: #eff0e4dc;
+text-align: center;
+padding: 10px;
+ }
+   
